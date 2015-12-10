@@ -7,7 +7,7 @@ Linux asennus: "sudo apt-get install python-pyaudio python3-pyaudio "
 ###SpeechRecognition
 Speech to Text ja  muuta.
 https://pypi.python.org/pypi/SpeechRecognition/
-Linux asennus: "sudo apt-get install python-pyaudio python3-pyaudio"
+Linux asennus: "pip install SpeechRecognition" tai "pip3 install SpeechRecognition"
 
 
 ###Pyttsx
